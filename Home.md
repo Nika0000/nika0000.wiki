@@ -1,0 +1,1 @@
+Welcome to the nika0000 wiki!
